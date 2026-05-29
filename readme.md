@@ -2,6 +2,7 @@
 
 <h3 align="center"> <a href="https://arxiv.org/abs/2404.19652">VimTS: A Unified Video and Image Text Spotter for Enhancing the Cross-domain Generalization</a></h3>
 
+> 说明：本仓库是基于原始 VimTS 项目的复现与数据适配版本。VimTS 原始论文、核心方法、模型设计和基础代码归原作者所有。本仓库维护者 Zhangmingsen01 主要完成复现实验整理，并补充了中文字符集扩展、BovText 数据适配、视频帧抽取、Bezier 文本框标注转换等功能。原始项目请见 <https://github.com/Yuliang-Liu/VimTS>。
 
 <h5 align="center">
 

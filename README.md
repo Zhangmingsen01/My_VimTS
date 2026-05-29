@@ -1,6 +1,25 @@
 # VimTS Local Ops Guide
 
-原始项目介绍、论文信息和通用安装说明见 [readme.md](/mnt/ShareDB_6TB/zhangmingsen2025/VimTS/readme.md)。
+## 项目来源与复现说明
+
+本仓库基于原始 VimTS 项目进行论文复现与 BovText 数据训练流程适配。VimTS 原始论文、核心方法、模型设计和基础代码归原作者所有。
+
+- 原始项目：<https://github.com/Yuliang-Liu/VimTS>
+- 原始论文：[VimTS: A Unified Video and Image Text Spotter for Enhancing the Cross-domain Generalization](https://arxiv.org/abs/2404.19652)
+- 原始作者：Yuliang Liu, Mingxin Huang, Hao Yan, Linger Deng, Weijia Wu, Hao Lu, Chunhua Shen, Lianwen Jin, Xiang Bai
+- 本仓库维护者：Zhangmingsen01，用于复现、实验整理和 BovText 数据适配
+
+本仓库相对于原始 VimTS 主要补充和整理了以下内容：
+
+- 中文字符集扩展
+- BovText 数据适配与训练入口整理
+- 视频帧抽取流程
+- Bezier 文本框标注转换为训练所需格式
+- 本地数据准备、训练、继续训练、监控与停止命令整理
+
+本仓库不上传训练数据集、模型权重、训练日志和实验结果目录。如需引用 VimTS 方法或论文结果，请优先引用原始论文和原始项目。
+
+原始项目介绍、论文信息和通用安装说明见 [readme.md](readme.md)。
 
 这个文件只整理当前这套本地数据准备、训练、继续训练、监控与停止命令。
 
