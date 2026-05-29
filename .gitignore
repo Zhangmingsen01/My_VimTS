@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local config
+.env
+.venv/
+venv/
+env/
+
+# Training data, generated outputs, and logs
+/data/
+/logs/
+/result/
+/eavaluate_result/
+/output/
+/outputs/
+wandb/
+
+# Model weights and large model artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+*.npz
+*.npy
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.log
+
+# Editor and OS files
+.DS_Store
+.vscode/
